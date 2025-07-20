@@ -1,25 +1,3 @@
-### Содержание
-
-- [Архитектура проекта](#архитектура-проекта)
-
-- [Как запускать проект](#как-запускать-проект)
-
-- [API Gateway](#api-gateway)
-
-- [GraphQL](#graphql)
-
-    - [Queries](#queries)
-
-        - [Users](#users)
-
-        - [Notifications](#notifications)
-
-    - [Mutations](#mutations)
-
-        - [Users](#users-1)
-
-        - [Notifications](#notifications-1)
-
 ### Архитектура проекта
 
 <img src="https://github.com/a1unade/bars-chat-bot/blob/main/materials/2.jpeg" />
