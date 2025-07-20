@@ -1,8 +1,8 @@
-### Архитектура проекта
+## Архитектура проекта
 
 <img src="https://github.com/a1unade/bars-chat-bot/blob/main/materials/2.jpeg" />
 
-### Как запускать проект
+## Как запускать проект
 
 Весь проект запускается с помощью `docker-compose`. 
 
