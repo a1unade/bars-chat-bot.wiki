@@ -1,8 +1,8 @@
-# Архитектура проекта
+## Архитектура проекта
 
 <img src="https://github.com/a1unade/bars-chat-bot/blob/main/materials/2.png" />
 
-# Как запускать проект
+## Как запускать проект
 
 Весь проект запускается с помощью `docker-compose`. 
 
@@ -27,7 +27,7 @@ make docker-rebuild
 
 <img src="https://github.com/a1unade/bars-chat-bot/blob/main/materials/1.png" />
 
-# API Gateway
+## API Gateway
 
 Для запросов к микросервисам настроен `API Gateway` и доступен по адресу `http://localhost:8088`
 
