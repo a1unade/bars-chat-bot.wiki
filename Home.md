@@ -33,3 +33,6 @@
 - Docker + Docker Compose
 
 - GitHub Actions (CI/CD)
+
+
+[Документация для разработчиков](https://a1unade.github.io/bars-chat-bot/)
